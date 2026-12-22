@@ -4,8 +4,11 @@ I’m interested in distributed data processing and machine learning infrastruct
 
 ## Selected open-source contributions
 
-- **TonY** — [Check the registration timeout earlier](https://github.com/tony-framework/TonY/pull/674) and [add a TensorFlow Estimator example for MNIST](https://github.com/tony-framework/TonY/pull/560).
-- **TensorFlow Estimator** — [Fix a documentation link in `train_and_evaluate`](https://github.com/tensorflow/estimator/pull/71).
+- **[Apache Paimon #11811](https://github.com/apache/paimon/pull/11811)** — Prevented the Flink sink from writing `_SUCCESS` before it received its first valid watermark.
+- **[TonY #560](https://github.com/tony-framework/TonY/pull/560)** — Added a runnable example of distributed MNIST training on YARN with TensorFlow Estimator.
+- **[Apache Iceberg #19471](https://github.com/apache/iceberg/pull/19471)** — Proposed shrinking Flink enumerator checkpoints by storing each unique combination of schema and partition spec only once.
+- **[Apache Paimon #11828](https://github.com/apache/paimon/pull/11828)** — Proposed an option to mark a partition complete when Flink’s watermark passes the partition end, without an extra idle period.
+- **[Apache Hadoop #9215](https://github.com/apache/hadoop/pull/9215)** — Drafted a fix to prevent an HDFS Router from rejecting a delegation token renewed by another Router.
 
 <!-- recent-activity:start -->
 
