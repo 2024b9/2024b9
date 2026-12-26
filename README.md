@@ -26,10 +26,10 @@ I’m interested in distributed data processing and machine learning infrastruct
 
 | Created | Issue | Status |
 | --- | --- | --- |
+| Dec&nbsp;25,&nbsp;2026 | [apache/paimon#12266](https://github.com/apache/paimon/issues/12266) · \[Feature\] Allow batch writes to discard conflicting inline compaction after a successful APPEND | Open |
 | Dec&nbsp;24,&nbsp;2026 | [apache/paimon#12245](https://github.com/apache/paimon/issues/12245) · \[Feature\] Skip partitions that already have the target bucket count in Spark rescale procedure | Open |
 | Dec&nbsp;21,&nbsp;2026 | [tensorflow/tensorflow#131557](https://github.com/tensorflow/tensorflow/issues/131557) · \[tf.data\] Support optional ISA-L acceleration for GZIP-compressed TFRecord datasets | Open |
 | Dec&nbsp;21,&nbsp;2026 | [intel/isa-l#488](https://github.com/intel/isa-l/issues/488) · \[igzip/shim\] CPython can crash after inflateInit2\_ rejects windowBits=47 | Open |
 | Dec&nbsp;11,&nbsp;2026 | [apache/paimon#11827](https://github.com/apache/paimon/issues/11827) · \[Feature\] Mark Flink sink partitions done when the watermark passes the partition end | Open |
-| Dec&nbsp;10,&nbsp;2026 | [apache/paimon#11810](https://github.com/apache/paimon/issues/11810) · \[Bug\] Partition Mark Done can trigger before the first valid Flink watermark | Closed |
 
 <!-- recent-activity:end -->
