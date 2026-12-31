@@ -20,11 +20,11 @@ I’m interested in distributed data processing and machine learning infrastruct
 
 | Created | Pull Request | Status |
 | --- | --- | --- |
+| Dec&nbsp;30,&nbsp;2026 | [apache/paimon#12450](https://github.com/apache/paimon/pull/12450) · \[hive\] Respect local-cache.enabled when loading tables in HiveCatalog | Open |
 | Dec&nbsp;24,&nbsp;2026 | [intel/isa-l#496](https://github.com/intel/isa-l/pull/496) · igzip/shim: clear state and msg on inflateInit2\_ failure | Open |
 | Dec&nbsp;22,&nbsp;2026 | [apache/hadoop#9215](https://github.com/apache/hadoop/pull/9215) · HDFS-18084. Recheck expired cached delegation tokens in ZooKeeper | Open |
 | Dec&nbsp;11,&nbsp;2026 | [apache/paimon#11828](https://github.com/apache/paimon/pull/11828) · \[flink\] Support partition-end triggering for Partition Mark Done | Open |
 | Dec&nbsp;11,&nbsp;2026 | [apache/iceberg#19471](https://github.com/apache/iceberg/pull/19471) · Flink: Reduce enumerator checkpoint size with opt-in V3 | Open |
-| Dec&nbsp;11,&nbsp;2026 | [apache/iceberg#19470](https://github.com/apache/iceberg/pull/19470) · Core: Refactor FileScanTask JSON serialization | Closed |
 
 ## Recent Issues
 
